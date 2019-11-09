@@ -23,7 +23,7 @@ The CVC requires drivers for the MCU’s SPI, CAN, SDIO, Analog-to-Digital Conve
 ST provides drivers for the STM32F7 MCU in the Hardware Abstraction Layer (HAL) and Low Layer (LL) APIs of the [STM32 Cube library](https://www.st.com/en/embedded-software/stm32cubef7.html). 
 
 ### Middleware Layer
-* FreeRTOS Operating System
+* [FreeRTOS Operating System](https://github.com/Dartmouth-Formula-Racing/DFR_CVC/wiki/FreeRTOS-Operating-System)
 * FatFs Filesystem
 * USB 
 
