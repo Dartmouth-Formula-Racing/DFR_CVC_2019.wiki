@@ -13,12 +13,14 @@ The firmware functions on several levels to operate the CVC:
 
 ### Driver Layer
 The CVC requires drivers for the MCU’s SPI, CAN, SDIO, Analog-to-Digital Converter, and timer I/O peripherals. Each peripheral and its purpose is listed below:
-* **SPI:** communication between MCU and 12V discrete I/Os
-* **CAN:** communicate over CAN to send torque commands and monitor data from drive inverter, BMS, engine ECU, and vehicle sensors
-* **SDIO:** write data to SD card for data logging
-* **I2C:** communicate with on-board accelerometer
-* **Analog-to-Digital converter:** receive analog inputs from vehicle sensors
-* **Timer I/O:** accept pulse-train inputs from wheel-speed sensors; generate PWM output to control servo motor for engine throttle control
+| Peripheral | Purpose |
+| ---------- | -------- |
+| SPI | communication between MCU and 12V discrete I/Os |
+| CAN | communicate over CAN to send torque commands and monitor data from drive inverter, BMS, engine ECU, and vehicle sensors |
+| SDIO | write data to SD card for data logging |
+| I2C | communicate with on-board accelerometer |
+| Analog-to-Digital converter | receive analog inputs from vehicle sensors |
+| Timer I/O | accept pulse-train inputs from wheel-speed sensors; generate PWM output to control servo motor for engine throttle control |
 
 ST provides drivers for the STM32F7 MCU in the Hardware Abstraction Layer (HAL) and Low Layer (LL) APIs of the [STM32 Cube library](https://www.st.com/en/embedded-software/stm32cubef7.html). 
 
