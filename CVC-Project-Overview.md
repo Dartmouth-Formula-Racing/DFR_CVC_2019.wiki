@@ -1,4 +1,3 @@
-## Project Overview
 ### What is the CVC?
 The CVC is a central computer that primarily determines the vehicle’s powertrain output and monitors its complex safety- critical systems. 
 
