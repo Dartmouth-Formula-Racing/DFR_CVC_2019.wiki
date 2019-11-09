@@ -20,6 +20,12 @@ The CVC requires drivers for the MCU’s SPI, CAN, SDIO, Analog-to-Digital Conve
 * **Analog-to-Digital converter:** receive analog inputs from vehicle sensors
 * **Timer I/O:** accept pulse-train inputs from wheel-speed sensors; generate PWM output to control servo motor for engine throttle control
 
+ST provides drivers for the STM32F7 MCU in the Hardware Abstraction Layer (HAL) and Low Layer (LL) APIs of the [STM32 Cube library](https://www.st.com/en/embedded-software/stm32cubef7.html). 
+
+### Middleware Layer
+* FreeRTOS Operating System
+* FatFs Filesystem
+* USB 
 
 
 
