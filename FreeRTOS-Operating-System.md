@@ -1,5 +1,5 @@
 ### Overview
-The CVC firmware uses FreeRTOS to implement a real-time operating system (RTOS). We
+The CVC firmware uses [FreeRTOS](https://www.freertos.org/) to implement a real-time operating system (RTOS). We
 selected our operating system for its ability to meet our system’s strict timing requirements, its
 extensive support documentation, and its scalability. Using FreeRTOS, the program is structured
 as multiple concurrent tasks. Each task is a separate thread of execution, and the scheduling of
