@@ -1,4 +1,4 @@
-Welcome to the DFR_CVC wiki!
+### Welcome to the DFR_CVC wiki!
 
 The goal of this wiki is to be the single, up-to-date source of information relating to the CVC software. 
 
